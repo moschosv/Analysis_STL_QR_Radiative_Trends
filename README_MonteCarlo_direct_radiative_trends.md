@@ -49,7 +49,7 @@ Trend_ngm3yr
 Error_ngm3yr
 ```
 
-`Trend_ngm3yr` is the component concentration trend in ng m-3 yr-1. `Error_ngm3yr` is the one-sigma-equivalent uncertainty used to sample the trend in the Monte Carlo calculation.
+`Trend_ngm3yr` is the component concentration trend in ng m-3 yr-1. `Error_ngm3yr` is the 95% confidence-interval half-width of the trend, used conservatively as the standard deviation when sampling the trend in the Monte Carlo calculation.
 
 The published analysis uses these species names:
 
